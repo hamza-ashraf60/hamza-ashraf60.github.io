@@ -1182,8 +1182,8 @@ nav a.nav-active::after{width:100%;}
       </div>
     </div>
     <div>
-      <form class="ctf" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        <div class="ctf-row">
+<form class="ctf" id="contactForm" action="https://formspree.io/f/mrenbdao" method="POST">
+  <div class="ctf-row">
           <label class="ctf-label" for="ctf-name">Name</label>
           <input type="text" id="ctf-name" name="name" placeholder="Your name" required>
         </div>
@@ -1595,11 +1595,6 @@ if(ctForm){
 
   ctForm.addEventListener('submit', async (e) => {
     e.preventDefault();
-
-    if(ctForm.action.includes('YOUR_FORM_ID')){
-      showCtMessage('Form is not connected yet — the Formspree ID in the action URL is still the placeholder.', true);
-      return;
-    }
 
     ctBtn.disabled = true;
     ctBtn.textContent = 'Sending...';
